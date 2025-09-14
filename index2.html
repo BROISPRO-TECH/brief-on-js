@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>document</title>
+</head>
+
+<body>
+    <h1 id="demo1"></h1>
+    <h1 id="demo2"></h1>
+    <button onclick="myFunc()">Click me</button>
+    <script>
+        function myFunc() {
+            var greetings;
+            var time = new Date().getHours();
+
+            if (time < 10) {
+                greetings = "good morning";
+                document.body.style.backgroundColor = "red";
+            } else if (time < 16) {
+                greetings = "good afternoon";
+                document.body.style.backgroundColor = "green";
+            } else if (time < 19) {
+                greetings = "good evening";
+                document.body.style.backgroundColor = "blue";
+            } else {
+                greetings = "good night";
+                document.body.style.backgroundColor = "yellow";
+            }
+            document.getElementById("demo1").innerHTML = "the current time is " + time;
+            document.getElementById("demo2").innerHTML = greetings;
+        }
+    </script>
+</body>
+
+</html>
